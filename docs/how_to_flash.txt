@@ -8,7 +8,7 @@ se der erro paste claude.
 
 Modo de flash: ligar IO0 a GND no esp32
 no powershell:
-cd C:\Users\Henrique\CLionProjects\ATLAS\esp32-face-tracker\build (primeira vez)
+cd (...)\esp32-face-tracker\build (primeira vez)
 
 py -m esptool --chip esp32 -p COM4 -b 115200 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x1000 bootloader/bootloader.bin 0x10000 esp32-face-tracker.bin 0x8000 partition_table/partition-table.bin
 
