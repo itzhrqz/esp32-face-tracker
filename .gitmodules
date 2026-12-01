@@ -1,0 +1,6 @@
+[submodule "submodules/esp32-camera"]
+	path = submodules/esp32-camera
+	url = https://github.com/espressif/esp32-camera.git
+[submodule "submodules/esp-dl"]
+	path = submodules/esp-dl
+	url = https://github.com/espressif/esp-dl.git

@@ -1,0 +1,24 @@
+Depois de mudar codigo:
+No cmd do WSL (CLion):
+
+idf.py set-target esp32
+idf.py build
+
+se der erro paste claude.
+
+Modo de flash: ligar IO0 a GND no esp32
+no powershell:
+cd C:\Users\Henrique\CLionProjects\ATLAS\esp32-face-tracker\build (primeira vez)
+
+py -m esptool --chip esp32 -p COM4 -b 115200 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x1000 bootloader/bootloader.bin 0x10000 esp32-face-tracker.bin 0x8000 partition_table/partition-table.bin
+
+Para dar logs usar py -m serial.tools.miniterm COM4 115200
+
+Para ele so correr o codigo tira o jumper de IO a GND.
+
+Sempre que "mudas de modo" ou seja queres ter modo flash ou modo de correr codigo dar restart no esp32, como ? nao clica botao so tira
+cabo usb e volta a meter.
+
+
+
+Ficheiro main.cpp tem most of the codigo.
